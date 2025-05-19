@@ -9,6 +9,7 @@
 This project is a Zapier clone built using Node.js and Express with a microservices architecture. It enables users to create, manage, and execute automated workflows (zaps) that involve various actions and triggers. The architecture is designed for scalability, reliability, and maintain ability, leveraging Kafka for event-driven communication between services.
 
 ## Architecture
+![image](https://github.com/user-attachments/assets/919fd0e4-aab0-4e60-aa01-17fba900b5c5)
 
 ### Microservices Overview
 
