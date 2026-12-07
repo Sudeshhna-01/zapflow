@@ -1,7 +1,7 @@
 <div align="center">
-<!--   <img src="https://github.com/ijanhv/dockify-api/raw/main/public/logo.png" alt="Dockify Logo" width="200"/> -->
   <h1>Zapflow</h1>
   <p><strong>Automate multiple workflows with Zapflow!</strong></p>
+  <p>Created by Sudeshhna Behera</p>
 </div>
 
 ## Overview
@@ -93,5 +93,5 @@ Kafka is used to handle asynchronous communication between services, ensuring th
 
 1. **Clone the Repository**:
   ```bash
-  git clone https://github.com/ijanhv/zapier.git
+  git clone <repository-url>
   cd zapier
